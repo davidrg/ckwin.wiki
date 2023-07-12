@@ -73,6 +73,9 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Session Tabs            | ❌                                       | ✅                      | ❌                       |
 | Find Text in Buffer     | ✅                                       | ❌                      | ❌                       |
 | Mouse Input             | ✅                                       | ✅                      | ✅                       |
+| 256 colors              | ❌                                       | ✅                      | ✅                       |
+| Bracketed Paste         | ❌                                       | ❔                      | ✅                       |
+| Alternate Screen Buffer | ❌                                       | ❔                      | ✅                       |
 | Unicode                 | ✅                                       | ✅                      | ✅                       |
 | Log Replaying           | ❌ ^                                     | ✅ ^                    | ❌                       |
 | Minimum Windows Version | NT 3.50, 95                             | NT 4.0, 95             | ❔                       |
