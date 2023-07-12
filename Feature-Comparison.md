@@ -73,8 +73,8 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Session Tabs            | ❌                                       | ✅                      | ❌                       |
 | Find Text in Buffer     | ✅                                       | ❌                      | ❌                       |
 | Mouse Input             | ✅                                       | ✅                      | ✅                       |
-| 256 colors              | ❌                                       | ✅                      | ✅                       |
-| Bracketed Paste         | ❌                                       | ❔                      | ✅                       |
+| 256 colors              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194) | ✅                      | ✅                       |
+| Bracketed Paste         | ❌ [#171](https://github.com/davidrg/ckwin/issues/171) | ❔                      | ✅                       |
 | Alternate Screen Buffer | ❌                                       | ❔                      | ✅                       |
 | Unicode                 | ✅                                       | ✅                      | ✅                       |
 | Log Replaying           | ❌ ^                                     | ✅ ^                    | ❌                       |
