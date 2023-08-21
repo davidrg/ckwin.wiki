@@ -32,12 +32,12 @@ Virtual Terminal connections over the following protocols/connection types:
 
 IP connections (SSH, Telnet, etc) can be made via the following methods:
 
-| Feature         | C-Kermit for Windows                                 | TeraTerm | PuTTY |
-|-----------------|------------------------------------------------------|----------|-------|
+| Feature         | C-Kermit for Windows                                   | TeraTerm | PuTTY |
+|-----------------|--------------------------------------------------------|----------|-------|
 | IPv4            | ✅                                                    | ✅        | ✅     |
-| IPv6            | ❌                                                    | ✅        | ✅     |
-| SOCKS 4/5 Proxy | ❌ [#78](https://github.com/davidrg/ckwin/issues/78) | ✅        | ✅     |
-| HTTP Proxy      | ❌ [#78](https://github.com/davidrg/ckwin/issues/78) | ✅        | ✅     |
+| IPv6            | ❌ [#224](https://github.com/davidrg/ckwin/issues/224)| ✅        | ✅     |
+| SOCKS 4/5 Proxy | ❌ [#78](https://github.com/davidrg/ckwin/issues/78)  | ✅        | ✅     |
+| HTTP Proxy      | ❌ [#78](https://github.com/davidrg/ckwin/issues/78)  | ✅        | ✅     |
 
 Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogin, proxies are only unsupported for SSH.
 
