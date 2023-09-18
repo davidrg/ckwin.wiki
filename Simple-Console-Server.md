@@ -25,7 +25,7 @@ tty3    stream  tcp     nowait  root    /usr/sbin/tcpd /usr/sbin/sredird 5 /dev/
 Then over in C-Kermit for Windows you can connect to /dev/ttyUSB2 on your console server, configure the serial port and start your session with something like this:
 ```
 set carrier-watch off                         ; Important - the next command will fail if carrier-watch is on
-set host console-server-hostname 7003 /telnet ; connect to port 7003 on console-server-hhostname
+set host console-server-hostname 7003 /telnet ; connect to port 7003 on console-server-hostname
 set speed 9600                                ; set the serial port speed to 9600
 set flow-control none                         ; Configure flow-control
 set stop-bits 1                               ; Configure stop-bits
@@ -34,6 +34,7 @@ connect                                       ; Begin terminal session
 ```
 
 At any point after the `set host` command you can see the current serial port settings with the `show communications` command:
+
 ![image](https://github.com/davidrg/ckwin/assets/1887527/16a73b6d-79f8-48ba-9026-a14cb2e63875)
 
 ## A Macro for Convenience
