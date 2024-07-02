@@ -21,6 +21,7 @@ Virtual Terminal connections over the following protocols/connection types:
 | RLogin     | ✅                         | ❌        | ✅     |
 | Named Pipe | ✅                         | ✅        | ✅     |
 | PTY        | ✅ (Windows 10 v1809+)     | ❌        | ❌     |
+| Cygwin     | ❌                         | ✅        | ❌     |
 | CTERM      | ✅ (Requires Pathworks32)  | ❌        | ❌     |
 | LAT        | ✅ (Requires Pathworks32)  | ❌        | ❌     |
 | Modem      | ✅ TAPI, RFC2217, built-in | ❌        | ❌     | 
@@ -64,6 +65,9 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | HTTPS     | ✅ (XP SP3+)                                           | ❌      | ❌    |
 | SFTP      | ❌ [#219](https://github.com/davidrg/ckwin/issues/219) | ✅      | ✅    |
 | SCP       | ❌                                                     | ✅      | ✅    |
+| None ^    | ✅                                                     | ✅      | ❌    |
+
+^ Transmit a file as though it were typed in to the keyboard. Both TeraTerm (File -> Send file) and C-Kermit (the `transmit` command, configured via the `set transmit` commands) support doing this, optionally with a delay between each line or character.
 
 ## Other Features
 | Feature                 | C-Kermit for Windows                    | TeraTerm               | PuTTY                   |
@@ -78,6 +82,7 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Alternate Screen Buffer | ❌ [#231](https://github.com/davidrg/ckwin/issues/231) | ✅                      | ✅                       |
 | Unicode                 | ✅                                       | ✅                      | ✅                       |
 | Log Replaying           | ❌ ^                                     | ✅ ^                    | ❌                       |
+| Duplicate Session       | ❌                                       | ✅                      | ✅                       |
 | Minimum Windows Version | NT 3.50, 95                             | NT 4.0, 95             | ❔                       |
 
 ^ Based on the TeraTerm documentation it sounds like the "log replay" function effectively just writes the log file out to the terminal emulator which will interpret any escape sequences it contains. You can likely achieve the same effect in C-Kermit for Windows with `pipe cmd /c "type session.log"`. CKW will switch back to the command screen automatically once the log has finished "replaying" but you can switch back with the `viewonly` command.
