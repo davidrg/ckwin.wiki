@@ -85,7 +85,24 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Duplicate Session       | ❌                                       | ✅                      | ✅                       |
 | Minimum Windows Version | NT 3.50, 95                             | NT 4.0, 95             | ❔                       |
 
-^ Based on the TeraTerm documentation it sounds like the "log replay" function effectively just writes the log file out to the terminal emulator which will interpret any escape sequences it contains. You can likely achieve the same effect in C-Kermit for Windows with `pipe cmd /c "type session.log"`. CKW will switch back to the command screen automatically once the log has finished "replaying" but you can switch back with the `viewonly` command.
+^ Based on the TeraTerm documentation it sounds like the "log replay" function effectively just writes the log file out to the terminal emulator which will interpret any escape sequences it contains. The following commands in C-Kermit should achieve the same effect:
+```
+SET TERMINAL TYPE VT320   ; Or any other supported terminal type
+SET INPUT PACING 50       ; How many miliseconds to pause between each character
+SET NETWORK TYPE FILE     ; Connect to a file
+SET HOST SESSION.LOG      ; set the filename
+CONNECT                   ; connect
+```
+If you find yourself doing this often, you could define a macro allowing you to do the job with a single command - `log_replay session.log`:
+```
+def log_reply {
+  SET TERMINAL TYPE VT320   ; Or any other supported terminal type
+  SET INPUT PACING 50       ; How many miliseconds to pause between each character
+  SET NETWORK TYPE FILE     ; Connect to a file
+  SET HOST \%1              ; set the filename
+  CONNECT                   ; connect
+}
+```
 
 ## Terminal Emulation
 
