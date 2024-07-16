@@ -14,6 +14,7 @@ Virtual Terminal connections over the following protocols/connection types:
 | Feature    | C-Kermit for Windows      | TeraTerm | PuTTY |
 |------------|---------------------------|----------|-------|
 | Serial     | ✅                         | ✅        | ✅     |
+| RFC2217 Serial over Telnet     | ✅                         | ❌        | ❌     |
 | SSH v1     | ❌                         | ✅        | ✅     |
 | SSH v2     | ✅ (XP SP3+)               | ✅        | ✅     |
 | Telnet     | ✅                         | ✅        | ✅     |
@@ -54,6 +55,7 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Protocol  | C-Kermit for Windows                                  | TeraTerm | PuTTY |
 |-----------|-------------------------------------------------------|----------|-------|
 | Kermit    | ✅ Complete implementation including server support    | ✅      | ❌    |
+| IKS Server| ✅                                                     | ❌      | ❌    |
 | X-MODEM   | ✅                                                     | ✅      | ❌    |
 | Y-MODEM   | ✅                                                     | ✅      | ❌    |
 | Z-MODEM   | ✅                                                     | ✅      | ❌    |
@@ -81,9 +83,13 @@ Note that CKW does support HTTP and SOCKS proxy connections for telnet and RLogi
 | Bracketed Paste         | ❌ [#171](https://github.com/davidrg/ckwin/issues/171) | ❔                      | ✅                       |
 | Alternate Screen Buffer | ❌ [#231](https://github.com/davidrg/ckwin/issues/231) | ✅                      | ✅                       |
 | Unicode                 | ✅                                       | ✅                      | ✅                       |
-| Log Replaying           | ❌ ^                                     | ✅ ^                    | ❌                       |
+| Log Replaying           | ✅ ^                                     | ✅ ^                    | ❌                       |
 | Duplicate Session       | ❌                                       | ✅                      | ✅                       |
 | Minimum Windows Version | NT 3.50, 95                             | NT 4.0, 95             | ❔                       |
+| Complete control over keyboard mapping | ✅                                       | ❌                      | ❌                       |
+| Optional menubar, toolbar and statusbar | ✅                                       | ✅                      | ❌                       |
+| Remote access via network or dial-in | ✅ †                                     | ❌                      | ❌                       |
+| stdin/stdout for automation/scripting | ✅                                       | ❌                      | ✅ (plink.exe)           |
 
 ^ Based on the TeraTerm documentation it sounds like the "log replay" function effectively just writes the log file out to the terminal emulator which will interpret any escape sequences it contains. The following commands in C-Kermit should achieve the same effect:
 ```
@@ -103,6 +109,8 @@ def log_reply {
   CONNECT                   ; connect
 }
 ```
+
+† C-Kermit can listen for incoming network or modem connections for remote access. Hostmode, a BBS-like kermit script, is an example of this.
 
 ## Terminal Emulation
 
