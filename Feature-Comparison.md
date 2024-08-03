@@ -27,6 +27,7 @@ Virtual Terminal connections over the following protocols/connection types:
 | LAT        | ✅ (Requires Pathworks32)  | ❌        | ❌     |
 | Modem      | ✅ TAPI, RFC2217, built-in | ❌        | ❌     | 
 | DLL        | ✅ ^                       | ❔        | ❔     | 
+| SUPDUP     | ❌                         | ❌        | ✅     |
 
 ^ CKW can make connections via a user-supplied/written DLL allowing support for other protocols not built-in.
 
