@@ -82,7 +82,8 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 | Scripting               | ✅ C-Kermit                              | ✅ "Tera Term Language" | ❌                       |
 | Keyboard Mapping        | ✅                                       | ✅                      | ❌                       |
 | Session Tabs            | ❌                                       | ✅                      | ❌                       |
-| Find Text in Buffer     | ✅                                       | ❌                      | ❌                       |
+| Find Text in Scrollback | ✅                                       | ❌                      | ❌                       |
+| Bookmarks in Scrollback | ✅                                       | ❌                      | ❌                       |
 | Mouse Input             | ✅                                       | ✅                      | ✅                       |
 | 256 colors              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194) | ✅                      | ✅                       |
 | Bracketed Paste         | ❌ [#171](https://github.com/davidrg/ckwin/issues/171) | ❔                      | ✅                       |
