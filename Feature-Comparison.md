@@ -49,11 +49,11 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 
 
 ## Forwarding
-| Feature                  | C-Kermit for Windows                                | TeraTerm | PuTTY |
-|--------------------------|-----------------------------------------------------|----------|-------|
+| Feature                  | C-Kermit for Windows                                 | TeraTerm | PuTTY |
+|--------------------------|------------------------------------------------------|----------|-------|
 | X11 over SSH             | ❌ [#73](https://github.com/davidrg/ckwin/issues/73) | ✅        | ✅     |
 | X11 over Telnet          | ✅                                                   | ❌        | ❌     |
-| Port forwarding over SSH | ❌ [#74](https://github.com/davidrg/ckwin/issues/74) | ✅        | ✅     |
+| Port forwarding over SSH | ✅ (coming in beta 7)                                | ✅        | ✅     |
 
 ## File Transfer
 
