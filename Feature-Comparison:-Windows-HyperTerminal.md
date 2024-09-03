@@ -1,9 +1,8 @@
-Kermit 95 still runs everywhere that Windows HyperTerminal does (Windows 95 to XP), and while HyperTerm doesn't seem to have evolved much through the various Windows releases that include it, Kermit 95 has. So it seems worthwhile to update [the old Kermit 95/HyperTerminal feature comparison from December 1995](https://www.columbia.edu/kermit/k95hyper.html) to include the current version of Kermit 95.
+Kermit 95 still runs everywhere that Windows HyperTerminal does (Windows 95 to XP), and while HyperTerm doesn't seem to have evolved much through the various Windows releases that include it, Kermit 95 has. So it seems worthwhile to update [the old Kermit 95/HyperTerminal feature comparison from December 1995](https://www.columbia.edu/kermit/k95hyper.html) to include the current version of Kermit 95. There probably were a few HyperTerminal enhancements over the years even if it doesn't appear to have visually changed (like telnet support in Windows 98) - if you know of anything that should be updated start a discussion or log a bug.
 
 *Note that this is **not** a comparison against Hilgraeves current [HyperTerminal](https://www.hilgraeve.com/hyperterminal/) or [HyperACCESS](https://www.hilgraeve.com/hyperaccess/) products which support more features than Windows HyperTerminal did*.
 
 The original performance comparisons of HyperTerminal and K95 v1.1 were done on an IBM PC 750-P90 with Windows 95 and a USR Sportster V.34 external modem connected to a 16550A buffered UART at 57600 bps with RTS/CTS flow control, over a 28800-bps V.34 connection. On the other end were US Robotics V.34 rack-mount modems connected to a Cisco ASM3 terminal server, and from there a TELNET connection over a local Ethernet to a Sun SparcServer 10. I've not attempted to do any benchmarks for K95 v3.0 but the performance should the same as, if not better than, K95 v1.1.
-
 
 |                          | HyperTerminal                       | Kermit 95 1.1                                | Kermit 95 3.0                                                                                           |
 |--------------------------|-------------------------------------|----------------------------------------------|---------------------------------------------------------------------------------------------------------|
@@ -44,7 +43,7 @@ The original performance comparisons of HyperTerminal and K95 v1.1 were done on 
 | **Scripting**            | No                                  | Yes                                          | Yes                                                                                                     |
 | **Character sets**       | No (5)                              | Yes, more than 30 selectable                 | Yes, more than 90 selectable including Utf8 on Windows NT |
 | **Compose key**          | No                                  | Yes                                          | Yes                                                                                                     |
-| **Telnet capability**    | No                                  | Yes                                          | Yes                                                                                                     |
+| **Telnet capability**    | Yes (as of Windows 98)              | Yes                                          | Yes                                                                                                     |
 | **File transfers**       | XYZMODEM, Kermit, Capture/Log/Paste | Kermit, XYZMODEM, Capture/Log/Paste/Transmit | Kermit, XYZMODEM, Capture/Log/Paste/Transmit, FTP, HTTP                                                 |
 | **Kermit Text file:**    | 557 cps (4)                         | 5573 cps                                     |                                                                                                         |  
 | **Kermit ZIP file:**     | 453 cps (4)                         | 3206 cps                                     |                                                                                                         |
@@ -56,7 +55,7 @@ The original performance comparisons of HyperTerminal and K95 v1.1 were done on 
 | **Redial**               | No (5)                              | Yes                                          | Yes                                                                                                     |
 | **Dial network modem:**  | No                                  | Yes                                          | Yes                                                                                                     |
 | **Long file names:**     | Yes                                 | Yes                                          | Yes                                                                                                     |
-| **Runs in Windows NT:**  | No                                  | Yes                                          | Yes, on all architectures (ARM64, x86-64, Itanium, x86, Alpha, MIPS, PowerPC) |
+| **Runs in Windows NT:**  | Yes (NT 4.0/2000/XP)                | Yes                                          | Yes, on all architectures (ARM64, x86-64, Itanium, x86, Alpha, MIPS, PowerPC) |
 
 *Note 1*:
 There is a bug in Windows 95 that prevents use of colors and attributes in a wide console screen. Kermit 95 fully supports 80/132 column selection and automatic mode switching, but wide screens are shown in black and white to sidestep the Windows 95 bug. When the Windows 95 bug is fixed, Kermit 95 can be told to write full attributes into wide screens. In HyperTerminal, 132 column mode is simulated by horizontal scrolling.
