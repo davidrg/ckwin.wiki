@@ -55,7 +55,7 @@ The original performance comparisons of HyperTerminal and K95 v1.1 were done on 
 | **Redial**               | No (5)                              | Yes                                          | Yes                                                                                                     |
 | **Dial network modem:**  | No                                  | Yes                                          | Yes                                                                                                     |
 | **Long file names:**     | Yes                                 | Yes                                          | Yes                                                                                                     |
-| **Runs in Windows NT:**  | Yes (NT 4.0/2000/XP)                | Yes                                          | Yes, on all architectures (ARM64, x86-64, Itanium, x86, Alpha, MIPS, PowerPC) |
+| **Runs in Windows NT:**  | Yes (NT 4.0/2000/XP)                | Yes                                          | Yes, NT 3.51+ on all architectures (ARM64, x86-64, Itanium, x86, Alpha, MIPS, PowerPC) |
 
 *Note 1*:
 There is a bug in Windows 95 that prevents use of colors and attributes in a wide console screen. Kermit 95 fully supports 80/132 column selection and automatic mode switching, but wide screens are shown in black and white to sidestep the Windows 95 bug. When the Windows 95 bug is fixed, Kermit 95 can be told to write full attributes into wide screens. In HyperTerminal, 132 column mode is simulated by horizontal scrolling.
