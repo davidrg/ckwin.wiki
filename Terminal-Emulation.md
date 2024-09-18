@@ -1,17 +1,17 @@
-C-Kermit for Windows and OS/2 emulates a wide variety of terminals. This page
+Kermit 95 emulates a wide variety of terminals. This page
 covers those terminal emulations providing links to more information on the 
-emulated terminals where possible along with notes on C-Kermits emulation
+emulated terminals where possible along with notes on K95s emulation
 of the terminal.
 
 This page is based on content from the
 [Terminal Types](https://www.kermitproject.org/k95manual/termtype.html) section
 of the Kermit 95 Manual.
 
-You can switch terminals at the C-Kermit command screen with the 
+You can switch terminals at the Kermit 95 command screen with the 
 `set terminal type` command or the left drop-down in the GUI version 
-of C-Kermit for Windows
+of Kermit 95
 
-Note that this page only applies to C-Kermit on Windows and OS/2.
+Note that this page only applies to Kermit 95. 
 On Unix and OpenVMS C-Kermit does not provide terminal emulation as you're
 already running it in a terminal emulator or a real terminal.
 
@@ -65,14 +65,14 @@ The Terminal Type is what is normally set to the remote host on connect. You can
 | wy370          | [Wyse WY-370](https://terminals-wiki.org/wiki/index.php/Wyse_WY-370)                                                       | Similar to the VT320 but with additional color capabilities. The full color palette is not supported, nor are certain other features such as multiple pages.                                                                                                                                                                                                                                                                                 |
 
 ## Restrictions 
-At this time, C-Kermit does not implement the following features for *any* terminal:
+At this time, Kermit 95 does not implement the following features for *any* terminal:
 * More than 16 colours
 * Local editing
 * Multiple pages / Multiple windows
 * Graphics (ReGIS, Sixel, etc)
 * Downloadable/soft fonts
 
-The console version of C-Kermit (C-Kermit for OS/2, k95.exe on Windows) has the following additional limitations:
+The console version of Kermit 95 (Kermit 95 for OS/2, k95.exe on Windows) has the following additional limitations:
 * No Dim characters - these are displayed in bold instead
 * No underlining - a different color is used instead
 * double-width and double-height characters are simulated
