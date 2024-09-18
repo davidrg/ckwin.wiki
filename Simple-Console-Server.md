@@ -1,4 +1,4 @@
-C-Kermit supports the Telnet com-port-control option ([RFC2217](https://datatracker.ietf.org/doc/html/rfc2217)) allowing it to control serial ports over the network. All you need is a suitable telnet server that supports this option and some serial ports for it to serve and C-Kermit can take care of the rest.
+Kermit 95 supports the Telnet com-port-control option ([RFC2217](https://datatracker.ietf.org/doc/html/rfc2217)) allowing it to control serial ports over the network. All you need is a suitable telnet server that supports this option and some serial ports for it to serve and Kermit 95 can take care of the rest. As Kermit 95 is just the Windows and OS/2 port of C-Kermit, all of this applies to C-Kermit on other platforms too.
 
 This means you can build yourself a cheap console server with some simple software and off-the-shelf parts you may already have lying around - a Raspberry Pi and some USB Serial adapters.
 
@@ -22,7 +22,7 @@ tty3    stream  tcp     nowait  root    /usr/sbin/tcpd /usr/sbin/sredird 5 /dev/
 ```
 
 ## Connecting
-Then over in C-Kermit for Windows you can connect to /dev/ttyUSB2 on your console server, configure the serial port and start your session with something like this:
+Then over in Kermit 95 you can connect to /dev/ttyUSB2 on your console server, configure the serial port and start your session with something like this:
 ```
 set carrier-watch off                         ; Important - the next command will fail if carrier-watch is on
 set host console-server-hostname 7003 /telnet ; connect to port 7003 on console-server-hostname
