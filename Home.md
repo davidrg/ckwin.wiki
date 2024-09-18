@@ -1,7 +1,7 @@
-Welcome to the C-Kermit for Windows and OS/2 wiki!
+Welcome to the Kermit 95 wiki!
 
 ## Documentation
-Documentation for C-Kermit on Windows and OS/2 is currently still the old Kermit 95 manual, most of which still applies: https://www.kermitproject.org/k95manual/
+Documentation for Kermit 95 is still being updated for the current release. In the meantime most of the content in the Kermit 95 v2.1 manual still applies: https://www.kermitproject.org/k95manual/
 
 For anything that isn't Windows specific or not described in the Kermit 95 manual, try the C-Kermit documentation: https://www.kermitproject.org/ckbindex.html
 
