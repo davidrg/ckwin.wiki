@@ -1,4 +1,4 @@
-C-Kermit for Windows has a dedicated keyboard mode for Emacs giving you Alt as the Meta key as you'd expect (the command screen being moved from Alt+x to Alt+F4) among other settings. It can be activated with: `set terminal keyboard-mode emacs`
+Kermit 95 has a dedicated keyboard mode for Emacs giving you Alt as the Meta key as you'd expect (the command screen being moved from Alt+x to Alt+F4) among other settings. It can be activated with: `set terminal keyboard-mode emacs`
 
 This mode isn't perfect though - when used with the Linux terminal type at least it leaves a handful of keys incorrectly mapped or not mapped at all making org-mode more difficult to use. If you run into these issues, the following may help correct them:
 
