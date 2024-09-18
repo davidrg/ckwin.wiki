@@ -1,4 +1,4 @@
-This is a quick table of the artifacts produced automatically by Github Actions. For more information on compiler support in CKW, see [Compiler Support](../blob/master/doc/compilers.md).
+This is a quick table of the artifacts produced automatically by Github Actions. For more information on compiler support in K95, see [Compiler Support](../blob/master/doc/compilers.md).
 
 Some of these artifacts are used for release builds for modern windows systems, while the builds for vintage windows (95, NT 3.x) are done manually with Visual C++ 6.0 and 2.0. Due to licensing restrictions these compilers can't be run from Github Actions (though they do work fine on modern Windows). The rest are just to detect accidental breakage in unusual build configurations or compilers that would otherwise be rarely tested.
 
@@ -43,7 +43,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-mingw64-cross</td> <!-- name -->
+<td>k95-mingw64-cross</td> <!-- name -->
 <td>MinGW-w64</td> <!-- compiler -->
 <td>Build-MinGW64-Linux</td> <!-- job -->
 <td>x64</td> <!-- CPU -->
@@ -59,7 +59,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-ow1.9-x86, dialer-ow1.9-x86</td> <!-- name -->
+<td>k95-ow1.9-x86, dialer-ow1.9-x86</td> <!-- name -->
 <td>OW 1.9</td> <!-- compiler -->
 <td>Build-OpenWatcom19-Win32</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -75,7 +75,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-ow1.9-x86-nt350</td> <!-- name -->
+<td>k95-ow1.9-x86-nt350</td> <!-- name -->
 <td>OW 1.9</td> <!-- compiler -->
 <td>Built-OpenWatcom19-Win32-NT-Legacy</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -91,7 +91,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc10-ia64</td> <!-- name -->
+<td>k95-vc10-ia64</td> <!-- name -->
 <td>Visual C++ 2010</td> <!-- compiler -->
 <td>Build-PSDK71 (ia64)</td> <!-- job -->
 <td>IA64</td> <!-- CPU -->
@@ -107,7 +107,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14-x64</td> <!-- name -->
+<td>k95-vc14-x64</td> <!-- name -->
 <td>Visual C++ 2015</td> <!-- compiler -->
 <td>Build-VisualCxx (x64, 14)</td> <!-- job -->
 <td>x64</td> <!-- CPU -->
@@ -123,7 +123,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14-x86</td> <!-- name -->
+<td>k95-vc14-x86</td> <!-- name -->
 <td>Visual C++ 2015</td> <!-- compiler -->
 <td>Build-VisualCxx (x86, 14)</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -140,7 +140,7 @@ Abbreviations in this table:
 
 
 <tr>
-<td>ckwin-vc14.2-x64</td> <!-- name -->
+<td>k95-vc14.2-x64</td> <!-- name -->
 <td>Visual C++ 2019</td> <!-- compiler -->
 <td>Build-VisualCxx (x64, 14.2)</td> <!-- job -->
 <td>x64</td> <!-- CPU -->
@@ -156,7 +156,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14.2-x86</td> <!-- name -->
+<td>k95-vc14.2-x86</td> <!-- name -->
 <td>Visual C++ 2019</td> <!-- compiler -->
 <td>Build-VisualCxx (x86, 14.2)</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -172,7 +172,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14.3-x64</td> <!-- name -->
+<td>k95-vc14.3-x64</td> <!-- name -->
 <td>Visual C++ 2022</td> <!-- compiler -->
 <td>Build-VisualCxx (x64, 14.3)</td> <!-- job -->
 <td>x64</td> <!-- CPU -->
@@ -188,7 +188,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14.3-x64</td> <!-- name -->
+<td>k95-vc14.3-x64</td> <!-- name -->
 <td>Visual C++ 2022</td> <!-- compiler -->
 <td>Build-VisualCxx (x64_arm, 14.3)</td> <!-- job -->
 <td>ARM32</td> <!-- CPU -->
@@ -204,7 +204,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14.3-x64</td> <!-- name -->
+<td>k95-vc14.3-x64</td> <!-- name -->
 <td>Visual C++ 2022</td> <!-- compiler -->
 <td>Build-VisualCxx (x64_arm64, 14.3)</td> <!-- job -->
 <td>ARM64</td> <!-- CPU -->
@@ -220,7 +220,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc14.3-x86</td> <!-- name -->
+<td>k95-vc14.3-x86</td> <!-- name -->
 <td>Visual C++ 2022</td> <!-- compiler -->
 <td>Build-VisualCxx (x86, 14.3)</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -236,7 +236,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc7.1-x86</td> <!-- name -->
+<td>k95-vc7.1-x86</td> <!-- name -->
 <td>Visual C++ 2003 Toolkit</td> <!-- compiler -->
 <td>Build-VCT2003-PSDK2003 (no)</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -252,7 +252,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc7.1-x86-insecure</td> <!-- name -->
+<td>k95-vc7.1-x86-insecure</td> <!-- name -->
 <td>Visual C++ 2003 Toolkit</td> <!-- compiler -->
 <td>Build-VCT2003-PSDK2003 (yes)</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -268,7 +268,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckwin-vc8-ia64</td> <!-- name -->
+<td>k95-vc8-ia64</td> <!-- name -->
 <td>Visual C++ 2005</td> <!-- compiler -->
 <td>Build-PSDK2003SP1-IA64</td> <!-- job -->
 <td>IA64</td> <!-- CPU -->
