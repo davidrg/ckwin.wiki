@@ -27,7 +27,7 @@ Abbreviations in this table:
 </tr>
 
 <tr>
-<td>ckos2-ow1.9-x86</td> <!-- name -->
+<td>k2-ow1.9-x86</td> <!-- name -->
 <td>OW 1.9</td> <!-- compiler -->
 <td>Build-OpenWatcom19-OS2</td> <!-- job -->
 <td>x86</td> <!-- CPU -->
@@ -39,7 +39,37 @@ Abbreviations in this table:
 <td>❌</td> <!-- srp? -->
 <td>❌</td> <!-- Kerberos -->
 <td>❌</td> <!-- SuperLAT -->
-<td></td> <!-- Notes-->
+<td>Zip of full build result</td> <!-- Notes-->
+</tr>
+<tr>
+<td>k2-full-install</td> <!-- name -->
+<td>OW 1.9</td> <!-- compiler -->
+<td>Build-OpenWatcom19-OS2</td> <!-- job -->
+<td>x86</td> <!-- CPU -->
+<td>32bit OS/2</td> <!-- Min Windows -->
+<td>❌</td> <!-- zlib? -->
+<td>❌</td> <!-- ssh? -->
+<td>❌</td> <!-- ssl? -->
+<td>✅</td> <!-- dialer? -->
+<td>❌</td> <!-- srp? -->
+<td>❌</td> <!-- Kerberos -->
+<td>❌</td> <!-- SuperLAT -->
+<td>OS/2 install distribution. Excludes IBM TCP/IP 2.0-4.0 interface DLL (SDK licensing issues).</td> <!-- Notes-->
+</tr>
+<tr>
+<td>k2-full-install</td> <!-- name -->
+<td>OW 1.9</td> <!-- compiler -->
+<td>Build-OpenWatcom19-OS2</td> <!-- job -->
+<td>x86</td> <!-- CPU -->
+<td>32bit OS/2</td> <!-- Min Windows -->
+<td>❌</td> <!-- zlib? -->
+<td>❌</td> <!-- ssh? -->
+<td>❌</td> <!-- ssl? -->
+<td>❌</td> <!-- dialer? -->
+<td>❌</td> <!-- srp? -->
+<td>❌</td> <!-- Kerberos -->
+<td>❌</td> <!-- SuperLAT -->
+<td>OS/2 install distribution. Excludes the dialer (broken), and IBM TCP/IP 2.0-4.0 interface DLL (SDK licensing issues).</td> <!-- Notes-->
 </tr>
 
 <tr>
