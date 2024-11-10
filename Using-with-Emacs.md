@@ -11,3 +11,20 @@ set term key emacs \6437 \27\27[D       ; Alt-LeftArrow -> Meta-LeftArrow
 set term key emacs \6439 \27\27[C       ; Alt-RightArrow -> Meta-RightArrow
 set term key emacs \2829 \3\24\77       ; Alt+Shift+Enter -> C-c C-x M (synonym for M-S-RET in org-mode) 
 ```
+
+## Opening Links with your Browser
+If you'd prefer Emacs to open links with the browser on your local machine, you can put something like this in your `.emacs` file:
+
+```elisp
+(defun k95-browse-url (url &optional new-window)
+  (cond ((not window-system)
+         (send-string-to-terminal (concat "\e_browse " url "\e\\")))
+        ;; [ some more cond cases here... ]
+        ;; the rest goes to external
+        (t
+         (browse-url-firefox url new-window))))
+
+(setq browse-url-browser-function 'k95-browse-url)
+```
+
+This will send an APC to kermit instructing it to run the `browse` command with the URL you triggered in Emacs. For this to work, you must have APCs turned on (`set terminal apc on`). Letting the remote machine ask Kermit to run commands, even if limited to "safe" commands (apc on rather than unchecked), can be a security risk so make sure you only do this if you trust the remote host.
