@@ -55,9 +55,9 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 ## Forwarding
 | Feature                     | Kermit 95                                             | TeraTerm | PuTTY |
 |-----------------------------|-------------------------------------------------------|----------|-------|
-| X11 over SSH                | ✅ (coming in beta 7)                                  | ✅        | ✅     |
+| X11 over SSH                | ✅                                                     | ✅        | ✅     |
 | X11 over Telnet             | ✅                                                     | ❌        | ❌     |
-| Port forwarding over SSH    | ✅ (coming in beta 7)                                  | ✅        | ✅     |
+| Port forwarding over SSH    | ✅                                                     | ✅        | ✅     |
 | Dynamic forwarding over SSH | ❌ [#297](https://github.com/davidrg/ckwin/issues/297) | ✅        | ✅     |
 
 ## File Transfer
@@ -87,7 +87,7 @@ each line or character.
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
-| Scripting                               | ✅ C-Kermit, REXX coming in Beta 7 for XP+ on x86/x86-64 | ✅ "Tera Term Language" | ❌                       |
+| Scripting                               | ✅ C-Kermit, REXX (XP+ on x86/x86-64)                   | ✅ "Tera Term Language" | ❌                       |
 | Keyboard Mapping                        | ✅                                                       | ✅                      | ❌                       |
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
