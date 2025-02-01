@@ -4,7 +4,7 @@ emulated terminals where possible along with notes on K95s emulation
 of the terminal.
 
 This page is based on content from the
-[Terminal Types](https://www.kermitproject.org/k95manual/termtype.html) section
+[Terminal Types](https://davidrg.github.io/ckwin/current/termtype.html/termtype.html) section
 of the Kermit 95 Manual.
 
 You can switch terminals at the Kermit 95 command screen with the 
@@ -82,5 +82,5 @@ supported, but they are not displayed in the status line. Instead, they can be d
 `\Kfnkeys` keyboard verb normally assigned to Alt-F.
 
 ## More Information
-* [Automatic Actions on Switching Terminal Types](https://www.kermitproject.org/k95manual/termtype.html#switch)
-* [Terminal Send Data Modes](https://www.kermitproject.org/k95manual/termtype.html#senddata)
+* [Automatic Actions on Switching Terminal Types](https://davidrg.github.io/ckwin/current/termtype.html#switch)
+* [Terminal Send Data Modes](https://davidrg.github.io/ckwin/current/termtype.html#senddata)
