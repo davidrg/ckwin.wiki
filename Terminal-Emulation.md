@@ -4,7 +4,7 @@ emulated terminals where possible along with notes on K95s emulation
 of the terminal.
 
 This page is based on content from the
-[Terminal Types](https://davidrg.github.io/ckwin/current/termtype.html/termtype.html) section
+[Terminal Types](https://davidrg.github.io/ckwin/current/termtype.html) section
 of the Kermit 95 Manual.
 
 You can switch terminals at the Kermit 95 command screen with the 
