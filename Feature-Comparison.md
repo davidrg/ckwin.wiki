@@ -64,7 +64,7 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 
 | Protocol  | Kermit 95                                             | TeraTerm | PuTTY |
 |-----------|-------------------------------------------------------|----------|-------|
-| Kermit    | ✅ Complete implementation including server support    | ✅      | ❌    |
+| Kermit    | ✅ Complete implementation including server support    | ✅ limited†      | ❌    |
 | IKS Server| ✅                                                     | ❌      | ❌    |
 | X-MODEM   | ✅                                                     | ✅      | ❌    |
 | Y-MODEM   | ✅                                                     | ✅      | ❌    |
@@ -78,6 +78,9 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 | SFTP      | ❌ [#219](https://github.com/davidrg/ckwin/issues/219) | ✅      | ✅    |
 | SCP       | ❌                                                     | ✅      | ✅    |
 | None ^    | ✅                                                     | ✅      | ❌    |
+
+† Tera Terms Kermit implementation is fairly limited lacking support for server mode or network
+  connections, and appears to have only very limited protocol options.
 
 ^ Transmit a file as though it were typed in to the keyboard. Both TeraTerm 
 (File -> Send file) and Kermit 95 (the `transmit` command, configured via the 
