@@ -5,7 +5,8 @@ emulators for Windows. Most of this information has been taken from the followin
 * https://ttssh2.osdn.jp/manual/4/en/
 * https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
-Additions/corrections/suggestions highly welcome!
+If you see something on here that isn't correct (or something you think shouldn't be left out) _**please**_ correct it or
+[raise it over on github discussions](https://github.com/davidrg/ckwin/discussions) so it can be corrected! It isn't helpful to anyone if some part of this page is incorrect or misleading.
 
 ## Connection Protocols
 
