@@ -22,6 +22,7 @@ Virtual Terminal connections over the following protocols/connection types:
 | Telnet-SSL                   | ✅ (XP SP3+)               | ❔        | ❔         |
 | RLogin                       | ✅                         | ❌        | ✅         |
 | Named Pipe                   | ✅                         | ✅        | ✅         |
+| NetBIOS                      | ✅ (OS/2 only)             | ❌        | ❌         |
 | PTY                          | ✅ (Windows 10 v1809+)     | ❌        | ✅ (pterm) |
 | Cygwin                       | ❌ †                       | ✅        | ❌         |
 | CTERM                        | ✅ (Requires Pathworks32)  | ❌        | ❌         |
@@ -46,6 +47,7 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 | IPv6            | ❌ † [#224](https://github.com/davidrg/ckwin/issues/224) | ✅        | ✅     |
 | SOCKS 4/5 Proxy | ❌ ^ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
 | HTTP Proxy      | ❌ ^ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
+| Telnet Proxy    | ❌                                                       | ✅        | ✅     |
 
 † IPv6 is only usable SSH connections
 
@@ -91,23 +93,31 @@ each line or character.
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
-| Scripting                               | ✅ C-Kermit, REXX (XP+ on x86/x86-64)                   | ✅ "Tera Term Language" | ❌                       |
+| Initial Release                         | November 1995 (as Kermit 95), July 1988 (as OS/2 C-Kermit) | 2004 (as TeraTerm), 1994 (as TeraTerm Pro) | January 1999 |
+| Scripting                               | ✅ C-Kermit, REXX (OS/2 and XP+ on x86/x86-64)         | ✅ "Tera Term Language" | ❌                       |
 | Keyboard Mapping                        | ✅                                                       | ✅                      | ❌                       |
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Bookmarks in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
 | 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194)   | ✅                      | ✅                       |
+| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
 | Bracketed Paste                         | ✅                                                       | ❔                      | ✅                       |
 | Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
 | Unicode                                 | ✅                                                       | ✅                      | ✅                       |
 | Log Replaying                           | ✅ ^                                                     | ✅ ^                    | ❌                       |
 | Duplicate Session                       | ❌                                                       | ✅                      | ✅                       |
-| Minimum Windows Version                 | NT 3.50, 95                                             | NT 4.0, 95             | ❔                       |
-| Complete control over keyboard mapping  | ✅                                                       | ❌                      | ❌                       |
+| Minimum Windows Version                 | NT 3.50, 95 (SSH and Secure Telnet require XP SP3 or newer) | NT 4.0, 95             | ❔                      |
+| Minimum OS/2    Version                 | OS/2 2.0 with IBM TCP/IP 2.0 (optional)                  | ❌                      | ❌ QPutty exists but is a decade out of date |
+| Linux/Unix Support                      | [C-Kermit](https://kermitproject.org/ckermit.html) provides most of K95s features, but without terminal emulation (you run it inside one, like xterm) or a built-in SSH client (wraps openssh) | ❌                        | ✅ |
+| Complete control over keyboard mapping  | ✅                                                       | ✅                      | ❌                       |
 | Optional menubar, toolbar and statusbar | ✅                                                       | ✅                      | ❌                       |
 | Remote access via network or dial-in    | ✅ †                                                     | ❌                      | ❌                       |
 | stdin/stdout for automation/scripting   | ✅                                                       | ❌                      | ✅ (plink.exe)           |
+| Kerberos Authentication                 | ✅ For SSH, Telnet, Rlogin, IKS and FTP. Requires MIT Kerberos for Windows | ❌    | ✅ |
+| GUI                                     | ✅ Windows only, not on NT 3.50 for Alpha/MIPS | ✅ | ✅ |
+| TUI/CLI (runs in a Windows console window) | ✅ With some limitations to its terminal emulation (eg, no double width/height characters, underlining, etc) | ❌ | ✅ [with no terminal emulation](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/plink-terminal.html) |
+| PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
 
 ^ Based on the TeraTerm documentation it sounds like the "log replay" function 
 effectively just writes the log file out to the terminal emulator which will 
@@ -152,7 +162,7 @@ Linux console; Microsoft VTNT; QNX ANSI and QNX Console; SCOANSI;
 Siemens Nixdorf BA80 and 97801-5xx; Sun Console; Televideo TVI910+, TVI925, TVI950;
 Volker Craig VC404; Wyse 30, 50, 60, 160, and 370
 
-For more details on the emulation profiles, see this page: https://www.kermitproject.org/k95manual/termtype.html
+For more details on the emulation profiles, see this page: https://davidrg.github.io/ckwin/current/termtype.html
 
 ### TeraTerm
 "VT100 emulation and selected VT200/300 emulation", Tektronix 4010
