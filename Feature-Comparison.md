@@ -103,6 +103,47 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Minimum OS/2    Version                 | OS/2 2.0 with IBM TCP/IP 2.0 (optional)                  | ❌                      | ❌ QPutty exists but is a decade out of date |
 | Linux/Unix Support                      | [C-Kermit](https://kermitproject.org/ckermit.html) provides most of K95s features, but without terminal emulation (you run it inside one, like xterm) or a built-in SSH client (wraps openssh) | ❌                        | ✅ |
 
+
+## Terminal Emulation
+
+| Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
+|-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
+| Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
+| 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194)   | ✅                      | ✅                       |
+| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
+| Bracketed Paste                         | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes| ❔   | ✅                       |
+| Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
+| OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
+| Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
+| Unicode                                 | ✅                                                       | ✅                      | ✅                       |
+| PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
+| SGR Attributes as Colours               | ✅ for blink, dim, italic, reverse, underline | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
+
+### Kermit 95
+
+Kermit 95 provides a fairly complete implementation of DECs VT52, VT100, VT102,
+VT220 and VT320 with colour and mouse extensions, double width and double-height characters,
+dim characters, italics and underlining. Multiple pages, soft-characters, sixels and ReGIS
+are *not* supported at this time.
+
+In addition to the industry standard VT series of terminals, Kermit 95 emulates
+a wide selection of other terminals including ANSI-BBS; Avatar/0+; AT386; BeBox ANSI;
+Data General DASHER D200, D210; Data General DASHER D217 in native and Unix modes;
+Hazeltine 1500; Heath/Zenith 19; Hewlett Packard 2621A; HPTERM; IBM HFT and AIXTERM; IBM 3151;
+Linux console; Microsoft VTNT; QNX ANSI and QNX Console; SCOANSI;
+Siemens Nixdorf BA80 and 97801-5xx; Sun Console; Televideo TVI910+, TVI925, TVI950;
+Volker Craig VC404; Wyse 30, 50, 60, 160, and 370
+
+For more details on the emulation profiles, see this page: https://davidrg.github.io/ckwin/current/termtype.html
+
+### TeraTerm
+"VT100 emulation and selected VT200/300 emulation", Tektronix 4010
+
+Supported Control Sequences: https://ttssh2.osdn.jp/manual/4/en/about/ctrlseq.html
+
+### PuTTY
+"an xterm terminal emulator"
+
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
@@ -112,26 +153,15 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Bookmarks in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
-| Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
-| 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194)   | ✅                      | ✅                       |
-| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
-| Bracketed Paste                         | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes| ❔   | ✅                       |
-| Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
-| OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
-| Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
-| Unicode                                 | ✅                                                       | ✅                      | ✅                       |
 | Log Replaying                           | ✅ ^                                                     | ✅ ^                    | ❌                       |
 | Duplicate Session                       | ❌                                                       | ✅                      | ✅                       |
-| Complete control over keyboard mapping  | ✅                                                       | ✅                      | ❌                       |
 | Optional menubar, toolbar and statusbar | ✅                                                       | ✅                      | ❌                       |
 | Remote access via network or dial-in    | ✅ †                                                     | ❌                      | ❌                       |
 | stdin/stdout for automation/scripting   | ✅                                                       | ❌                      | ✅ (plink.exe)           |
 | Kerberos Authentication                 | ✅ For SSH, Telnet, Rlogin, IKS and FTP. Requires MIT Kerberos for Windows | ❌    | ✅ |
 | GUI                                     | ✅ Windows only, not on NT 3.50 for Alpha/MIPS | ✅ | ✅ |
 | TUI/CLI (runs in a Windows console window) | ✅ With some limitations to its terminal emulation (eg, no double width/height characters, underlining, etc) | ❌ | ✅ [with no terminal emulation](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/plink-terminal.html) |
-| PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
 | Configurable per-character delay        | ✅ for any connection type: `set output pacing` | ✅ For serial only, per character or per line | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/character-line-delay.html) |
-| SGR Attributes as Colours               | ✅ for blink, dim, italic, reverse, underline | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
 | GUI Authentication Dialogs              | ✅ optional     | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/gui-auth.html) |
 | Keyboard shortcuts for select & copy    | ✅              | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/keyboard-copy.html) |
 | Execute Local Command requested by host | ✅ APC - off by default for obvious security reasons, can be limited to "safe" commands only if you trust the host | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc.html) |
@@ -161,30 +191,3 @@ def log_reply {
 
 † Kermit 95 can listen for incoming network or modem connections for remote 
 access. [Hostmode](https://davidrg.github.io/ckwin/current/#hostmode), a BBS-like kermit script, is an example of this.
-
-## Terminal Emulation
-
-### Kermit 95
-
-Kermit 95 provides a fairly complete implementation of DECs VT52, VT100, VT102,
-VT220 and VT320 with colour and mouse extensions, double width and double-height characters,
-dim characters, italics and underlining. Multiple pages, soft-characters, sixels and ReGIS
-are *not* supported at this time.
-
-In addition to the industry standard VT series of terminals, Kermit 95 emulates
-a wide selection of other terminals including ANSI-BBS; Avatar/0+; AT386; BeBox ANSI;
-Data General DASHER D200, D210; Data General DASHER D217 in native and Unix modes;
-Hazeltine 1500; Heath/Zenith 19; Hewlett Packard 2621A; HPTERM; IBM HFT and AIXTERM; IBM 3151;
-Linux console; Microsoft VTNT; QNX ANSI and QNX Console; SCOANSI;
-Siemens Nixdorf BA80 and 97801-5xx; Sun Console; Televideo TVI910+, TVI925, TVI950;
-Volker Craig VC404; Wyse 30, 50, 60, 160, and 370
-
-For more details on the emulation profiles, see this page: https://davidrg.github.io/ckwin/current/termtype.html
-
-### TeraTerm
-"VT100 emulation and selected VT200/300 emulation", Tektronix 4010
-
-Supported Control Sequences: https://ttssh2.osdn.jp/manual/4/en/about/ctrlseq.html
-
-### PuTTY
-"an xterm terminal emulator"
