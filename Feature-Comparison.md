@@ -106,7 +106,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
-| Initial Release                         | November 1995 (as Kermit 95), July 1988 (as OS/2 C-Kermit) | 2004 (as TeraTerm), 1994 (as TeraTerm Pro) | January 1999 |
+| Initial Release                         | July 2011 (as open source), November 1995 (as Kermit 95), July 1988 (as OS/2 C-Kermit) | 2004 (as TeraTerm), 1994 (as TeraTerm Pro) | January 1999 |
 | Scripting                               | ✅ C-Kermit, REXX (OS/2 and XP+ on x86/x86-64)         | ✅ "Tera Term Language" | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/scripting.html) |
 | Keyboard Mapping                        | ✅                                                       | ✅                      | ❌ [not-supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/key-mapping.html) |
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
