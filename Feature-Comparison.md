@@ -53,8 +53,6 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 
 ^ Note that K95 does support HTTP and SOCKS proxy connections for telnet and RLogin, proxies are only unsupported for SSH.
 
-
-
 ## Forwarding
 | Feature                     | Kermit 95                                             | TeraTerm | PuTTY |
 |-----------------------------|-------------------------------------------------------|----------|-------|
@@ -90,26 +88,40 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 `set transmit` commands) support doing this, optionally with a delay between 
 each line or character.
 
+## Platform Support
+
+The platforms supported by the latest stable release only. Note that Kermit 95s beta releases are stable releases for all intents and purposes - the last proper stable release was in 2003 and isn't freely redistributable. Kermit 95 3.0 will likely loose the beta tag once the features that went missing in its open-sourcing have been added back in. 
+
+| Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
+|-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
+| Version                                 | Kermit 95 3.0 beta 7 (27 January 2025)                  | Tera Term 5.3 (8 September 2024) | PuTTY 0.83 (28 February 2025) |
+| Minimum Windows Version                 | NT 3.50, 95 (SSH and Secure Telnet require XP SP3 or newer) | v5.3 needs at least Windows Vista (Windows XP gives "Not a valid Win32 application")  | Windows XP (Windows 2000 and older produce "Not a valid win32 application"). 3rd-party (not always up-to-date) builds exist for older Windows versions not officially supported, including Win32s. |
+| Native x86-64 Windows support           | ✅ | ❌ [not supported](https://github.com/TeraTermProject/teraterm/issues/129) but can apparently be built from source | ✅ |
+| Native ARM64 Windows support            | ✅ | ❌ | ✅ |
+| Native ARM32 Windows support            | ✅ | ❌ | ✅ |
+| Other Windows Architectures             | Alpha, MIPS, PowerPC, Alpha64 and Itanium (all without SSH support) | none | none officially, but 3rd party builds (not always up to date) exist |
+| Minimum OS/2    Version                 | OS/2 2.0 with IBM TCP/IP 2.0 (optional)                  | ❌                      | ❌ QPutty exists but is a decade out of date |
+| Linux/Unix Support                      | [C-Kermit](https://kermitproject.org/ckermit.html) provides most of K95s features, but without terminal emulation (you run it inside one, like xterm) or a built-in SSH client (wraps openssh) | ❌                        | ✅ |
+
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
 | Initial Release                         | November 1995 (as Kermit 95), July 1988 (as OS/2 C-Kermit) | 2004 (as TeraTerm), 1994 (as TeraTerm Pro) | January 1999 |
-| Scripting                               | ✅ C-Kermit, REXX (OS/2 and XP+ on x86/x86-64)         | ✅ "Tera Term Language" | ❌                       |
-| Keyboard Mapping                        | ✅                                                       | ✅                      | ❌                       |
+| Scripting                               | ✅ C-Kermit, REXX (OS/2 and XP+ on x86/x86-64)         | ✅ "Tera Term Language" | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/scripting.html) |
+| Keyboard Mapping                        | ✅                                                       | ✅                      | ❌ [not-supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/key-mapping.html) |
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Bookmarks in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
 | 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194)   | ✅                      | ✅                       |
 | 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
-| Bracketed Paste                         | ✅                                                       | ❔                      | ✅                       |
+| Bracketed Paste                         | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes| ❔   | ✅                       |
 | Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
+| OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
+| Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅                                                       | ✅                      | ✅                       |
 | Log Replaying                           | ✅ ^                                                     | ✅ ^                    | ❌                       |
 | Duplicate Session                       | ❌                                                       | ✅                      | ✅                       |
-| Minimum Windows Version                 | NT 3.50, 95 (SSH and Secure Telnet require XP SP3 or newer) | NT 4.0, 95             | ❔                      |
-| Minimum OS/2    Version                 | OS/2 2.0 with IBM TCP/IP 2.0 (optional)                  | ❌                      | ❌ QPutty exists but is a decade out of date |
-| Linux/Unix Support                      | [C-Kermit](https://kermitproject.org/ckermit.html) provides most of K95s features, but without terminal emulation (you run it inside one, like xterm) or a built-in SSH client (wraps openssh) | ❌                        | ✅ |
 | Complete control over keyboard mapping  | ✅                                                       | ✅                      | ❌                       |
 | Optional menubar, toolbar and statusbar | ✅                                                       | ✅                      | ❌                       |
 | Remote access via network or dial-in    | ✅ †                                                     | ❌                      | ❌                       |
@@ -118,6 +130,11 @@ each line or character.
 | GUI                                     | ✅ Windows only, not on NT 3.50 for Alpha/MIPS | ✅ | ✅ |
 | TUI/CLI (runs in a Windows console window) | ✅ With some limitations to its terminal emulation (eg, no double width/height characters, underlining, etc) | ❌ | ✅ [with no terminal emulation](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/plink-terminal.html) |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
+| Configurable per-character delay        | ✅ for any connection type: `set output pacing` | ✅ For serial only, per character or per line | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/character-line-delay.html) |
+| SGR Attributes as Colours               | ✅ for blink, dim, italic, reverse, underline | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
+| GUI Authentication Dialogs              | ✅ optional     | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/gui-auth.html) |
+| Keyboard shortcuts for select & copy    | ✅              | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/keyboard-copy.html) |
+| Execute Local Command requested by host | ✅ APC - off by default for obvious security reasons, can be limited to "safe" commands only if you trust the host | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc.html) |
 
 ^ Based on the TeraTerm documentation it sounds like the "log replay" function 
 effectively just writes the log file out to the terminal emulator which will 
@@ -143,7 +160,7 @@ def log_reply {
 ```
 
 † Kermit 95 can listen for incoming network or modem connections for remote 
-access. Hostmode, a BBS-like kermit script, is an example of this.
+access. [Hostmode](https://davidrg.github.io/ckwin/current/#hostmode), a BBS-like kermit script, is an example of this.
 
 ## Terminal Emulation
 
