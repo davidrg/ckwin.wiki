@@ -31,6 +31,8 @@ Virtual Terminal connections over the following protocols/connection types:
 | DLL                          | ✅ ‡                       | ❔        | ❔         | 
 | SUPDUP                       | ❌                         | ❌        | ✅         |
 
+For more details on supported telnet options, see [Telnet Options](https://github.com/davidrg/ckwin/wiki/Feature-Comparison/#telnet-options) further down this page
+
 † While Kermit 95 has no specific support for Cygwin, you can access the Cygwin console via a PTY on sufficiently
 new versions of Windows. PTYs on Windows do come with some limitations though so it's not a true replacement for
 proper Cygwin support. You can open a Cygwin session in K95 with a command such as `pty cmd /c C:\\cygwin64\\cygwin.bat`
@@ -45,13 +47,13 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 |-----------------|---------------------------------------------------------|----------|-------|
 | IPv4            | ✅                                                       | ✅        | ✅     |
 | IPv6            | ❌ † [#224](https://github.com/davidrg/ckwin/issues/224) | ✅        | ✅     |
-| SOCKS 4/5 Proxy | ❌ ^ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
-| HTTP Proxy      | ❌ ^ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
+| SOCKS 4/5 Proxy | ❌ ‡ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
+| HTTP Proxy      | ❌ ‡ [#78](https://github.com/davidrg/ckwin/issues/78)   | ✅        | ✅     |
 | Telnet Proxy    | ❌                                                       | ✅        | ✅     |
 
 † IPv6 is only usable SSH connections
 
-^ Note that K95 does support HTTP and SOCKS proxy connections for telnet and RLogin, proxies are only unsupported for SSH.
+‡ Note that K95 does support HTTP and SOCKS proxy connections for telnet and RLogin, proxies are only unsupported for SSH.
 
 ## Forwarding
 | Feature                     | Kermit 95                                             | TeraTerm | PuTTY |
@@ -65,7 +67,7 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 
 | Protocol  | Kermit 95                                             | TeraTerm | PuTTY |
 |-----------|-------------------------------------------------------|----------|-------|
-| Kermit    | ✅ Complete implementation including server support    | ✅ limited†      | ❌    |
+| Kermit    | ✅ Complete implementation including server support    | ✅ limited †     | ❌    |
 | IKS Server| ✅                                                     | ❌      | ❌    |
 | X-MODEM   | ✅                                                     | ✅      | ❌    |
 | Y-MODEM   | ✅                                                     | ✅      | ❌    |
@@ -78,12 +80,12 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 | HTTPS     | ✅ (XP SP3+)                                           | ❌      | ❌    |
 | SFTP      | ❌ [#219](https://github.com/davidrg/ckwin/issues/219) | ✅      | ✅    |
 | SCP       | ❌                                                     | ✅      | ✅    |
-| None ^    | ✅                                                     | ✅      | ❌    |
+| None ‡    | ✅                                                     | ✅      | ❌    |
 
 † Tera Terms Kermit implementation is fairly limited lacking support for server mode or network
   connections, and appears to have only very limited protocol options.
 
-^ Transmit a file as though it were typed in to the keyboard. Both TeraTerm 
+‡ Transmit a file as though it were typed in to the keyboard. Both TeraTerm 
 (File -> Send file) and Kermit 95 (the `transmit` command, configured via the 
 `set transmit` commands) support doing this, optionally with a delay between 
 each line or character.
@@ -153,10 +155,10 @@ Supported Control Sequences: https://ttssh2.osdn.jp/manual/4/en/about/ctrlseq.ht
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Bookmarks in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
-| Log Replaying                           | ✅ ^                                                     | ✅ ^                    | ❌                       |
+| Log Replaying                           | ✅ †                                                     | ✅ ^                    | ❌                       |
 | Duplicate Session                       | ❌                                                       | ✅                      | ✅                       |
 | Optional menubar, toolbar and statusbar | ✅                                                       | ✅                      | ❌                       |
-| Remote access via network or dial-in    | ✅ †                                                     | ❌                      | ❌                       |
+| Remote access via network or dial-in    | ✅ ‡                                                     | ❌                      | ❌                       |
 | stdin/stdout for automation/scripting   | ✅                                                       | ❌                      | ✅ (plink.exe)           |
 | Kerberos Authentication                 | ✅ For SSH, Telnet, Rlogin, IKS and FTP. Requires MIT Kerberos for Windows | ❌    | ✅ |
 | GUI                                     | ✅ Windows only, not on NT 3.50 for Alpha/MIPS | ✅ | ✅ |
@@ -166,7 +168,7 @@ Supported Control Sequences: https://ttssh2.osdn.jp/manual/4/en/about/ctrlseq.ht
 | Keyboard shortcuts for select & copy    | ✅              | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/keyboard-copy.html) |
 | Execute Local Command requested by host | ✅ APC - off by default for obvious security reasons, can be limited to "safe" commands only if you trust the host | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc.html) |
 
-^ Based on the TeraTerm documentation it sounds like the "log replay" function 
+† Based on the TeraTerm documentation it sounds like the "log replay" function 
 effectively just writes the log file out to the terminal emulator which will 
 interpret any escape sequences it contains. The following commands in K95 should
 achieve the same effect:
@@ -189,5 +191,43 @@ def log_reply {
 }
 ```
 
-† Kermit 95 can listen for incoming network or modem connections for remote 
+‡ Kermit 95 can listen for incoming network or modem connections for remote 
 access. [Hostmode](https://davidrg.github.io/ckwin/current/#hostmode), a BBS-like kermit script, is an example of this.
+
+## Telnet Options
+
+Contrary to popular opinion, telnet is not equivalent to a raw TCP socket. The telnet protocol supports a large number of options which must be negotiated between the client and server during connection establishment. The table below documents the options supported by one or more of the programs in this comparison. For more information on Telnet support in Kermit 95, see [Kermit 95 Telnet Reference](https://davidrg.github.io/ckwin/current/telnet.html). Supported options in PuTTY and Tera Term are from inspecting the code (on 2025-03-03) as their documentation does not explicitly state what is supported. For a list of all possible Telnet options, see [Telnet Options](https://www.iana.org/assignments/telnet-options/telnet-options.xhtml) at IANA.
+
+| Option | Name                | RFCs                                       | Kermit 95 | TeraTerm | PuTTY |
+|--------|---------------------|--------------------------------------------|-----------|----------|-------|
+| 0      | Binary              | [RFC856](https://www.iana.org/go/rfc856)   | ✅        | ✅      | ✅    |
+| 1      | Echo                | [RFC857](https://www.iana.org/go/rfc857)   | ✅        | ✅      | ✅    |
+| 3      | Suppress Go Ahead   | [RFC858](https://www.iana.org/go/rfc858)   | ✅        | ✅      | ✅    |
+| 18     | Logout              | [RFC727](https://www.iana.org/go/rfc727)   | ✅        | ❌      | ❌    |
+| 23     | Send Location       | [RFC779](https://www.iana.org/go/rfc779)   | ✅        | ❌      | ❌    |
+| 24     | Terminal Type       | [RFC1091](https://www.iana.org/go/rfc1091) | ✅ †      | ✅      | ✅    |
+| 31     | NAWS                | [RFC1073](https://www.iana.org/go/rfc1073) | ✅        | ✅      | ✅    |
+| 32     | Terminal Speed      | [RFC1079](https://www.iana.org/go/rfc1079) | ❌        | ✅      | ✅    |
+| 35     | X Display Location  | [RFC1096](https://www.iana.org/go/rfc1096) | ✅        | ❌      | ❌    |
+| 36     | Environment Option  | [RFC1408](https://www.iana.org/go/rfc1408) | ❌        | ❌      | ✅    |
+| 37     | Authentication      | [RFC2941](https://www.iana.org/go/rfc2941) | ✅ ‡      | ❌      | ❌    |
+| 38     | Encryption          | [RFC2946](https://www.iana.org/go/rfc2946) | ✅ §      | ❌      | ❌    |
+| 39     | New Environment     | [RFC1572](https://www.iana.org/go/rfc1572) | ✅        | ❌      | ✅    |
+| 44     | Com Port Control    | [RFC2217](https://www.iana.org/go/rfc2217) | ✅        | ❌      | ❌    |
+| 46     | START TLS           | [Internet Draft](https://datatracker.ietf.org/doc/html/draft-ietf-tn3270e-telnet-tls-05) | ✅        | ❌      | ❌ |
+| 47     | KERMIT              | [RFC2840](https://www.iana.org/go/rfc2840) | ✅        | ❌      | ❌    |
+| 49     | Forward X           | [Internet Draft](https://datatracker.ietf.org/doc/html/draft-altman-telnet-fwdx-03) | ✅        | ❌      | ❌    |
+| 138    | Pragma Logon¶       | None/Proprietary | ✅        | ❌      | ❌    |
+| 139    | Pragma SSP Logon¶   | None/Proprietary | ✅        | ❌      | ❌    |
+| 140    | Pragma Heartbeat¶   | None/Proprietary | ✅        | ❌      | ❌    |
+| 200    | IBM SAK ††          | None?            | ✅        | ❌      | ❌    |
+
+† As PuTTY and Tera Term only emulate a single terminal type, they simply report their terminal type to the remote host. Kermit 95 supports many terminal types, so if the telnet server doesn't like the currently chosen terminal type, Kermit 95 will keep trying different terminal types until it lands on one the server supports. The OpenVMS telnet server is one example of a telnet server that may actually reject a chosen terminal type causing Kermit 95 to switch to another.
+
+‡ Kermit 95 supports Kerberos V authentication on modern Windows hosts if MIT Kerberos for Windows is installed. It can optionally be built from source with Kerberos IV and SRP authentication (requires obsolete/unmaintained libraries).
+
+§ Kermit 95 supports all (now quite obsolete) encryption types listed in the RFC: CAST128_CFB64, CAST128_OFB64, CAST5_40_CFB64, CAST5_40_OFB64, DES3_CFB64, DES3_OFB64, DES_CFB64 and DES_OFB64.
+
+¶ Commands to configure these Pragma Systems Telnet Server proprietary telnet options (eg, `set telopt pragma-logon`) are currently hidden, and `show telopt` does not show these options. They were added for Kermit 95 v2.2 (never released) and have likely not been tested since then. 
+
+†† Another hidden telnet option, this is for IBMs Secure Attention Key. For use with the \Ktn_sak kverb. 
