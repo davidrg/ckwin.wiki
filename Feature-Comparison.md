@@ -111,13 +111,13 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
-| 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194)   | ✅                      | ✅                       |
+| 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194) - coming in the next release (beta 8) | ✅                      | ✅                       |
 | 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
-| Bracketed Paste                         | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes| ❔   | ✅                       |
+| Bracketed Paste                         | ✅ | ✅   | ✅                       |
 | Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
 | OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
-| Unicode                                 | ✅                                                       | ✅                      | ✅                       |
+| Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
 | SGR Attributes as Colours               | ✅ for blink, dim, italic, reverse, underline | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
 
