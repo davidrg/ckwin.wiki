@@ -119,7 +119,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
-| SGR Attributes as Colours               | ✅ for blink, dim, italic, reverse, underline | ✅ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
+| SGR Attributes as Colours               | ✅ for normal, blink, dim, italic, reverse, underline. | ✅ For normal, bold, blink, reverse, url, underline | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
 
 ### Kermit 95
 
