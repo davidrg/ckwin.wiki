@@ -112,7 +112,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
 | 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194) - coming in the next release (beta 8) | ✅                      | ✅                       |
-| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220)   | ❌                      | ✅                       |
+| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220) - coming in the next release (beta 8) | ❌                      | ✅                       |
 | Bracketed Paste                         | ✅ | ✅   | ✅                       |
 | Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
 | OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
