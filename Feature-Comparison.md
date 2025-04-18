@@ -119,7 +119,12 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
-| SGR Attributes as Colours               | ✅ for normal, blink, dim, italic, reverse, underline. | ✅ For normal, bold, blink, reverse, url, underline | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) |
+| SGR Bold Attribute                      | ✅ as bold font, bright color, bold font+bright color, or specific color | ✅ As font and/or color | ✅ Bold font, or ANSI color (or both)  |
+| SGR Dim Attribute                       | ✅ same as bold, or a specific (dim by default) color       | ❌ Unsupported   | ✅ |
+| SGR Blink Attribute                     | ✅ as blinking text (default), or specific color  | ❌ As color only | ✅ As color by default, blink option under terminal settings |
+| SGR Italic Attribute                    | ✅ as italic font, or specific color | ❌ Unsupported   | ❌ Unsupported  |
+| SGR Underline Attribute                 | ✅ as underlined font, or specific color | ✅ as font and/or color | ✅ |
+| SGR Attributes as Colours               | ✅ for normal, blink, dim, italic, reverse, underline. | ✅ For normal, bold, blink, reverse, url, underline | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) (except for bold) |
 
 ### Kermit 95
 
