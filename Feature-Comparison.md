@@ -146,10 +146,10 @@ For more details on the emulation profiles, see this page: https://davidrg.githu
 ### TeraTerm
 "VT100 emulation and selected VT200/300 emulation", Tektronix 4010
 
-Supported Control Sequences: https://ttssh2.osdn.jp/manual/4/en/about/ctrlseq.html
+Based on the available documentation, it also implements a selection of VT420 and xterm features: https://teratermproject.github.io/manual/5/en/about/ctrlseq.html
 
 ### PuTTY
-"an xterm terminal emulator"
+"an xterm terminal emulator", though it should be noted that its emulation does have known bugs and it is missing a _substantial_ number of control sequences and parameters compared to Kermit 95 and TeraTerm.
 
 ## Other Features
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
