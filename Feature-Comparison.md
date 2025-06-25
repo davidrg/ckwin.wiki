@@ -119,6 +119,9 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
+| Host-programmable status line           | ✅ | ❌ | ❌ |
+| Flash window on bell                    | ✅ coming in the next release (beta 8) | ❌ | ❌ |
+| OSC-52 copy & paste                     | ✅ coming in the next release (beta 8), off by default | ✅ off by default | ❌ |
 | SGR Bold Attribute                      | ✅ as bold font, bright color, bold font+bright color, or specific color | ✅ As font and/or color | ✅ Bold font, or ANSI color (or both)  |
 | SGR Dim Attribute                       | ✅ same as bold, or a specific (dim by default) color       | ❌ Unsupported   | ✅ |
 | SGR Blink Attribute                     | ✅ as blinking text (default), or specific color  | ❌ As color only | ✅ As color by default, blink option under terminal settings |
