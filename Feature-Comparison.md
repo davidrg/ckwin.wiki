@@ -163,7 +163,7 @@ Based on the available documentation, it also implements a selection of VT420 an
 | Session Tabs                            | ❌                                                       | ✅                      | ❌                       |
 | Find Text in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
 | Bookmarks in Scrollback                 | ✅                                                       | ❌                      | ❌                       |
-| Log Replaying                           | ✅ †                                                     | ✅ ^                    | ❌                       |
+| Log Replaying                           | ✅ †                                                     | ✅ †                    | ❌                       |
 | Duplicate Session                       | ❌                                                       | ✅                      | ✅                       |
 | Optional menubar, toolbar and statusbar | ✅                                                       | ✅                      | ❌                       |
 | Remote access via network or dial-in    | ✅ ‡                                                     | ❌                      | ❌                       |
