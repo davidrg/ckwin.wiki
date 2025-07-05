@@ -111,8 +111,8 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
-| 256 colors                              | ❌ [#194](https://github.com/davidrg/ckwin/issues/194) - coming in the next release (beta 8) | ✅                      | ✅                       |
-| 24-bit color                            | ❌ [#220](https://github.com/davidrg/ckwin/issues/220) - coming in the next release (beta 8) | ❌                      | ✅                       |
+| 256 colors                              | ✅ coming in the next release (beta 8) | ✅                      | ✅                       |
+| 24-bit color                            | ✅ coming in the next release (beta 8) | ❌                      | ✅                       |
 | Bracketed Paste                         | ✅ | ✅   | ✅                       |
 | Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
 | OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
@@ -128,6 +128,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | SGR Blink Attribute                     | ✅ as blinking text (default), or specific color  | ❌ As color only | ✅ As color by default, blink option under terminal settings |
 | SGR Italic Attribute                    | ✅ as italic font, or specific color | ❌ Unsupported   | ❌ Unsupported  |
 | SGR Underline Attribute                 | ✅ as underlined font, or specific color | ✅ as font and/or color | ✅ |
+| SGR Crossed-Out Attribute               | ✅ coming in the next release (beta 8) - as crossed-out font, or specific color | ❌ Unsupported | ✅ |
 | SGR Attributes as Colours               | ✅ for normal, blink, dim, italic, reverse, underline. | ✅ For normal, bold, blink, reverse, url, underline | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/sgr-as-colours.html) (except for bold) |
 
 ### Kermit 95
