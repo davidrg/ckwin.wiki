@@ -88,7 +88,9 @@ IP connections (SSH, Telnet, etc) can be made via the following methods:
 ‡ Transmit a file as though it were typed in to the keyboard. Both TeraTerm 
 (File -> Send file) and Kermit 95 (the `transmit` command, configured via the 
 `set transmit` commands) support doing this, optionally with a delay between 
-each line or character.
+each line or character. K95 can also be set to wait for a prompt to appear
+before transmitting the next line, and to wait for a character to be echod back
+before transmitting the next one.
 
 ## Platform Support
 
