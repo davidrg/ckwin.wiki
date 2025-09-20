@@ -121,7 +121,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
 | PCTERM Keyboard Mode                    | ✅ | ❌ | ❌ |
-| Host-programmable status line           | ✅ | ❌ | ❌ |
+| Host-programmable status line           | ✅ | ✅ | ❌ |
 | Flash window on bell                    | ❌ coming in the next release (beta 8) | ❌ | ❌ |
 | Synchronized Output                     | ❌ coming in the next release (beta 8) | ❌ | ❌ |
 | OSC-52 copy & paste                     | ❌ coming in the next release (beta 8), off by default | ✅ off by default | ❌ |
