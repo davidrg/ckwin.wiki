@@ -19,7 +19,7 @@ Virtual Terminal connections over the following protocols/connection types:
 | SSH v1                       | ❌                         | ✅        | ✅         |
 | SSH v2                       | ✅ (XP SP3+)               | ✅        | ✅         |
 | Telnet                       | ✅                         | ✅        | ✅         |
-| Telnet-SSL                   | ✅ (XP SP3+)               | ❔        | ❔         |
+| Telnet-SSL/TLS               | ✅ (XP SP3+)               | ❌        | ❌         |
 | RLogin                       | ✅                         | ❌        | ✅         |
 | Named Pipe                   | ✅                         | ✅        | ✅         |
 | NetBIOS                      | ✅ (OS/2 only)             | ❌        | ❌         |
@@ -98,10 +98,9 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 
 | Feature                                 | Kermit 95                                               | TeraTerm               | PuTTY                   |
 |-----------------------------------------|---------------------------------------------------------|------------------------|-------------------------|
-| Version                                 | Kermit 95 3.0 beta 7 (27 January 2025)                  | Tera Term 5.3 (8 September 2024) | PuTTY 0.83 (28 February 2025) |
+| Version                                 | Kermit 95 3.0 beta 7 (27 January 2025)                  | Tera Term 5.5 (17 September 2025) | PuTTY 0.83 (28 February 2025) |
 | Minimum Windows Version                 | NT 3.50, 95 (SSH and Secure Telnet require XP SP3 or newer) | v5.3 needs at least Windows Vista (Windows XP gives "Not a valid Win32 application")  | Windows XP (Windows 2000 and older produce "Not a valid win32 application"). 3rd-party (not always up-to-date) builds exist for older Windows versions not officially supported, including Win32s. |
-| Native x86-64 Windows support           | ✅ | ❌ [not supported](https://github.com/TeraTermProject/teraterm/issues/129) but can apparently be built from source | ✅ |
-| Native ARM64 Windows support            | ✅ | ❌ | ✅ |
+| Native x86-64 and ARM64 Windows support | ✅ | ✅ new in v5.5.0 | ✅ |
 | Native ARM32 Windows support            | ✅ | ❌ | ✅ |
 | Other Windows Architectures             | Alpha, MIPS, PowerPC, Alpha64 and Itanium (all without SSH support) | none | none officially, but 3rd party builds (not always up to date) exist |
 | Minimum OS/2    Version                 | OS/2 2.0 with IBM TCP/IP 2.0 (optional)                  | ❌                      | ❌ QPutty exists but is a decade out of date |
