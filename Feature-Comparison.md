@@ -114,8 +114,12 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | Mouse Input                             | ✅                                                       | ✅                      | ✅                       |
 | 256 colors                              | ❌ coming in the next release (beta 8) | ✅                      | ✅                       |
 | 24-bit color                            | ❌ coming in the next release (beta 8) | ❌                      | ✅                       |
-| Bracketed Paste                         | ✅ | ✅   | ✅                       |
-| Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231)   | ✅                      | ✅                       |
+| Bracketed Paste                         | ✅ | ✅   | ✅                        |
+| Alternate Screen Buffer                 | ❌ [#231](https://github.com/davidrg/ckwin/issues/231) - coming in the next release (beta 8)   | ✅                      | ✅                       |
+| VT420 Macros                            | ❌ - coming in the next release (beta 8)                | ❌                    | ❌                     |
+| VT420 Paging                            | ❌ - coming in the next release (beta 8)                | ❌                    | ❌                     |
+| VT420 Rectangular Area Operations       | ✅                | ❌ Erase only         | ❌                     |
+| Double Height/Double Wide lines         | ✅                | ❌                    | ✅                     |
 | OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
 | Unicode                                 | ✅ Plane 0 only, [#315](https://github.com/davidrg/ckwin/issues/315) for other planes | ✅                      | ✅                       |
