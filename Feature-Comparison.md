@@ -119,7 +119,7 @@ The platforms supported by the latest stable release only. Note that Kermit 95s 
 | VT420 Macros                            | ❌ - coming in the next release (beta 8)                | ❌                    | ❌                     |
 | VT420 Paging                            | ❌ - coming in the next release (beta 8)                | ❌                    | ❌                     |
 | VT420 Rectangular Area Operations       | ✅                | ❌ Erase only         | ❌                     |
-| VT420 Left/Right Margins                | ❌                | ✅                    | ❌                     |
+| VT420 Left/Right Margins                | ❌ - coming in the next release (beta 8)| ✅                    | ❌                     |
 | Double Height/Double Wide lines         | ✅                | ❌                    | ✅                     |
 | OSC 8 Hyperlinks                        | ❌ [#123](https://github.com/davidrg/ckwin/issues/123) - an [equivalent private escape sequence](https://github.com/davidrg/ckwin/wiki/Hyperlinks) is supported however | ❌ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/osc8.html) |
 | Clickable URLs                          | ✅                                                       | ❔ | ❌ [not supported](https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/url-launching.html)
