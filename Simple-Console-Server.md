@@ -42,6 +42,7 @@ At any point after the `set host` command you can see the current serial port se
 If your settings are always going to be the same and the only variable that changes is the port number you're connecting to, you can save yourself a lot of typing by putting a macro in your k95custom.ini that does most of the work for you! The example below takes only one parameter - the serial port number. It then calculates the TCP/IP port number, tries to connect, and on success configures the remote serial port and begins a terminal session:
 ```
 def serial {
+	; Define some variables local to this macro
 	local port host
 	
 	; Change this value to the hostname or IP of your console server
@@ -53,7 +54,11 @@ def serial {
 	
 	echo Connecting to \m(host) port \m(port)...
 	
-	set carrier-watch off                 
+    ; If a modem isn't connected to the console server serial port then we've
+	; got to turn this off or the connection will fail.
+	set carrier-watch off
+
+	; Connect to the console server
 	set host \m(host) \m(port) /telnet
 	
 	; If anything goes wrong connecting to the console server don't bother
@@ -69,13 +74,13 @@ def serial {
 	set parity none                 
 
 	; Begin terminal session      
-	connect    
+	connect
 }
 ```
 
 You can then connect to serial port 3 on your console server with ```serial 3```, the result being:
 ```
-[C:\apps\kermit\] CKW> serial 3
+[C:\apps\kermit\] K-95> serial 3
 Connecting to 10.0.1.24 port 7003...
  Trying 10.0.1.24... (OK)
 Connected to SRedird 2.2.1 /dev/ttyUSB2
