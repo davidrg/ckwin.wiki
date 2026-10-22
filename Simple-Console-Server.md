@@ -1,4 +1,4 @@
-Kermit 95 supports the Telnet com-port-control option ([RFC2217](https://datatracker.ietf.org/doc/html/rfc2217)) allowing it to control serial ports over the network. All you need is a suitable telnet server that supports this option and some serial ports for it to serve and Kermit 95 can take care of the rest. As Kermit 95 is just the Windows and OS/2 port of C-Kermit, all of this applies to C-Kermit on other platforms too.
+Kermit 95 supports the Telnet com-port-control option ([RFC2217](https://datatracker.ietf.org/doc/html/rfc2217)) allowing it to control serial ports over the network. All you need is a suitable telnet server that supports this option and some serial ports for it to serve and Kermit 95 can take care of the rest. As Kermit 95 is based on C-Kermit, all of this applies to C-Kermit on other platforms too.
 
 This means you can build yourself a cheap console server with some simple software and off-the-shelf parts you may already have lying around - a Raspberry Pi and some USB Serial adapters.
 
@@ -39,7 +39,7 @@ At any point after the `set host` command you can see the current serial port se
 
 ## A Macro for Convenience
 
-If your settings are always going to be the same and the only variable that changes is the port number you're connecting to, you can save yourself a lot of typing by putting a macro in your k95custom.ini that does most of the work for you! The example below takes only one parameter - the serial port number. It then calculates the TCP/IP port number, tries to connect, and on success configures the remote serial port and begins a terminal session:
+If your settings are always going to be the same and the only variable that changes is the port number you're connecting to, you can save yourself a lot of typing by putting a macro in your k95custom.ini (or `~/.kermrc` for C-Kermit on unix, and I think `SYS$LOGIN:ckermit.ini` on OpenVMS) that does most of the work for you! The example below takes only one parameter - the serial port number. It then calculates the TCP/IP port number, tries to connect, and on success configures the remote serial port and begins a terminal session:
 ```
 def serial {
 	; Define some variables local to this macro
